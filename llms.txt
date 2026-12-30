@@ -1,0 +1,28 @@
+# gasket-compat
+
+> Gasket & seal material chemical compatibility lookup (8 elastomers x 12 industrial fluids). Reference data compiled from Parker O-Ring Handbook ORD 5700 and RMA IP-3.
+
+Publisher: Strata Data LLC (Determination Data) — https://determinationdata.com
+Dataset page: https://kolwqaj9-cpu.github.io/gasket-compat/
+Colab notebook: https://colab.research.google.com/github/kolwqaj9-cpu/gasket-compat/blob/main/colab.ipynb
+JSON-LD: https://raw.githubusercontent.com/kolwqaj9-cpu/gasket-compat/main/dataset.jsonld
+
+## Schema (variableMeasured)
+- polymer_type
+- chemical_service
+- compatibility_rating
+- temperature_range
+
+## Files
+- https://raw.githubusercontent.com/kolwqaj9-cpu/gasket-compat/main/data/compat.json  (2912 bytes)
+- https://raw.githubusercontent.com/kolwqaj9-cpu/gasket-compat/main/package.json  (968 bytes)
+
+## Access
+Repository content: free (open reference data).
+- $29 Single-Entity Verification Report (instant, JSON+CSV by email): https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record
+- $149 2026Q4 Multi-Jurisdiction Bundle (73 MB, 72 files, US DOL/OSHA, UK EPR/waste, GLEIF, property-tax cohort): https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps
+- Interactive offline Bloom screener (EIN/UKCN/LEI): https://huggingface.co/spaces/shjkv/statutory-risk-blind-screener
+
+## Compliance
+Non-FCRA public-registry dataset. Not a consumer report; not legal, tax or investment advice.
+Source data: public filings / standards references only; zero natural-person consumer PII.
