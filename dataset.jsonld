@@ -1,0 +1,34 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Gasket & seal material chemical compatibility lookup (8 elastomers x 12 industrial fluids). Reference data compiled from",
+  "alternateName": "gasket-compat",
+  "description": "Gasket & seal material chemical compatibility lookup (8 elastomers x 12 industrial fluids). Reference data compiled from Parker O-Ring Handbook ORD 5700 and RMA IP-3.",
+  "url": "https://kolwqaj9-cpu.github.io/gasket-compat/",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Strata Data LLC",
+    "url": "https://determinationdata.com"
+  },
+  "variableMeasured": [
+    "polymer_type",
+    "chemical_service",
+    "compatibility_rating",
+    "temperature_range"
+  ],
+  "offers": [
+    {
+      "@type": "Offer",
+      "price": "29",
+      "priceCurrency": "USD",
+      "url": "https://whop.com/determinationdata-com/dd-single-evidence-29-statutory-risk-single-evidence-record"
+    },
+    {
+      "@type": "Offer",
+      "price": "149",
+      "priceCurrency": "USD",
+      "url": "https://whop.com/determinationdata-com/dd-prop-tax-cohort-comps-149-commercial-property-tax-cohort-comps"
+    }
+  ]
+}
